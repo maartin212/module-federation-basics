@@ -1,0 +1,44 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ESNext"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler", // Best for Rsbuild/Rspack
+    "jsx": "react-jsx", // Updated from 'preserve' for React 18+
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@shared/*": [
+        "./shared/*"
+      ],
+      "*": [
+        "./@mf-types/*"
+      ] // For automatic Federation types
+    },
+    "resolveJsonModule": true,
+    "allowJs": true,
+    "checkJs": false,
+    "strict": true,
+    "noEmit": true, // Rsbuild handles emission
+    "isolatedModules": true, // Recommended for SWC/Rspack
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "src",
+    "shared",
+    "rsbuild.config.ts", // Point to your new config
+    "module-federation.config.ts",
+    "./@mf-types/*" // Include generated types
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

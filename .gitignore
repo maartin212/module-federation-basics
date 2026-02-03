@@ -1,0 +1,22 @@
+# Dependency folders in any sub-directory
+**/node_modules/
+
+# Build outputs
+**/dist/
+**/build/
+
+# Rsbuild/Rspack caches
+**/.rsbuild/
+**/.rspack/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Module Federation auto-generated types
+**/@mf-types/
+**/@mf-types.zip
+
+# Environment variables (Safety)
+.env*
